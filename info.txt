@@ -1,0 +1,34 @@
+TDD  (Test Drive Develeopment) es desarrollador en base a pruebas, que signfica que a diferencia del modelo convencional de 
+primero diseñar,despues escrbir codigo y despues hacer pruebas, aqui primero de hacaen las pruebas antes del desarorllo, 
+primero de disñea, despues de hacen los test (lo que de sesarollaremos mas adelante) y luego se desarolla.
+
+QA (Quality Assurance) Aseguramiento de la calidad, es un proceso que asegura que el software cumple con los requisitos y 
+expectativas del cliente. Esto se logra a través de la implementación de pruebas y revisiones en cada etapa del desarrollo del software.
+EL QA se asegura que funciona por lo que general se hace posterior al desarrollo.
+
+EL hacer los test despues del desarollo tiene algunas desventajas:
+- Puede llevar a un aumento en el costo y el tiempo de desarrollo, ya que los errores se detectan más tarde en el proceso.
+- La retroalimentación sobre la calidad del software se recibe más tarde, lo que puede dificultar la identificación y corrección de problemas.
+Ademas despes de escirbir los test en este punto de que dan feedback exactamente? como nos aseguramos que si esta verde de verdad este funcionando?
+- Puede fomentar una mentalidad de "solo arreglarlo después", en lugar de prevenir problemas desde el principio, ya que nos puede llegar el 
+pensamiento de para que invertir ese tiempo si ya funciona.
+-Casi siempre te lleva a solo pensar en el camino feliz, ignorando posibles casos de borde o errores que podrían surgir, porque solo tomas en cuenta que
+ el código funciona en situaciones ideales, pero no en escenarios más complejos o inesperados.
+ 
+En TDD primero se empieza con un test en rojo, luego se implmenta el codigo para pasarlo a verde y se ahi se refactoriza todo lo necesario y mejorarlo.
+
+Para aplicar TTD hay 3 reglas iterativas: 
+- No se debe escribir codigo de produccion hasta que se haya escrito un test que falle
+- NO vas a escribir más de un test a la vez
+- No vas a escribir más código de producción hasta que todos los tests existentes pasen.
+- NO vas a escribir más código de producción del necesario para que el test pase. (no se deben adelantar a tests que todavía no se escriben solo porque 
+creemos que ya entendimos o se nos ocurrió otro porque se nos pueden pasar corner case (casos que no tuvimos en cuenta))
+
+
+TDD tiene ventajas: 
+- Da más confianza al refactorizar código (porque ya tenemos el test y sabemos que el código funciona si pasan)
+- Normalmente terminamos con un mejor diseño ya que separamos mejor los casos.
+- Mejora el code coverage (la cobertura de código es una métrica que indica qué porcentaje del código fuente de un programa ha sido ejecutado durante las pruebas.)
+- Depurar errores más rápido
+- Ayudan a documentar el código ya que ahí se define lo que hacen las cosas (qué parámetros usa y qué deberías esperar que resuelva)
+

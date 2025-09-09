@@ -1,7 +1,9 @@
 {
   "editor.formatOnSave": false,                // evita que entre Prettier u otro formatter
   "editor.defaultFormatter": null,
-  "editor.codeActionsOnSave": { "source.fixAll.eslint": true }, // ESLint hace los auto-fixes
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  }, // ESLint hace los auto-fixes
   "prettier.enable": false,                    // por si tienes la extensión activa
   "prettier.requireConfig": true,              // si no hay .prettierrc, Prettier NO corre
   "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"]
